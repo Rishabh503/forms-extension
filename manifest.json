@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Links & Form Helper",
+  "description": "Store and quickly access your frequently used links and form data.",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": ["storage", "activeTab", "scripting"],
+  "icons": {
+    "128": "public/icon.svg"
+  },
+  "content_scripts": [
+    {
+      "js": ["src/content.js"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["src/content.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
